@@ -71,6 +71,10 @@ constants/   Image and icon exports
 assets/      Fonts, icons and images
 ```
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for bug reports and project rules, and [SECURITY.md](SECURITY.md) to report a vulnerability.
+
 ## License
 
 The code is released under the [MIT License](LICENSE). The Poppins fonts in `assets/fonts` are licensed separately under the [SIL Open Font License 1.1](https://openfontlicense.org).
