@@ -12,6 +12,8 @@
 
 module.exports = {
   preset: "jest-expo",
+  // The preset does not transform .jsx files.
+  transform: { "^.+\\.jsx$": "babel-jest" },
   setupFilesAfterEnv: ["@testing-library/jest-native/extend-expect"],
   transformIgnorePatterns: [
     "node_modules/(?!(jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|react-clone-referenced-element|@sentry/.*|@unimodules/.*|unimodules|sentry-expo|native-base)",

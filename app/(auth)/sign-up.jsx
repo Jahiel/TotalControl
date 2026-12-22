@@ -20,6 +20,7 @@ const SignUp = () => {
   const submit = async () => {
     if (!form.username || !form.email || !form.password) {
       Alert.alert("Error", "Merci de remplir tout les champs");
+      return;
     }
     setisSubmitting(true);
     try {
@@ -82,7 +83,7 @@ const SignUp = () => {
               href="/sign-in"
               className="text-lg font-psemibold text-secondary"
             >
-              <Text>S&apos;inscrire</Text>
+              <Text>Se connecter</Text>
             </Link>
           </View>
         </View>

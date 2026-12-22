@@ -19,6 +19,7 @@ const SignIn = () => {
   const submit = async () => {
     if (!form.email || !form.password) {
       Alert.alert("Error", "Merci de remplir tout les champs");
+      return;
     }
     setisSubmitting(true);
     try {
